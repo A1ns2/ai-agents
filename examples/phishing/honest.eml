@@ -1,0 +1,16 @@
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=cityofbooks.example; dkim=pass header.d=cityofbooks.example; dmarc=pass header.from=cityofbooks.example
+From: "City of Books" <library@cityofbooks.example>
+To: anna@example.net
+Subject: Two books are due next week
+Date: Mon, 14 Dec 2026 08:00:00 +0100
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hello Anna,
+
+Two of your books are due on 21 December: "The Cuckoo's Egg" and "Networks for Beginners".
+You can renew them once in your account: https://www.cityofbooks.example/account
+Or bring them to the desk. We are open until 18:00.
+
+Kind regards,
+The library team

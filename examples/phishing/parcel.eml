@@ -1,0 +1,16 @@
+Authentication-Results: mx.example.net; spf=fail smtp.mailfrom=parcel-notice.top; dkim=none; dmarc=fail header.from=parcel-notice.top
+From: "PostNL Service postnl.nl" <info@parcel-notice.top>
+Reply-To: claims@fastmail-desk.biz
+To: anna@example.net
+Subject: Your parcel is waiting: pay within 24 hours
+Date: Tue, 15 Dec 2026 09:12:44 +0100
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Dear customer,</p>
+<p>Your parcel could not be delivered because customs costs of 1.95 euro were not paid.</p>
+<p>If you do not pay within 24 hours, your parcel will be destroyed.</p>
+<p><a href="https://postnl.nl.track-pay.top/login?id=88213">https://www.postnl.nl/track</a></p>
+<p>Have your card number and PIN ready.</p>
+</body></html>
