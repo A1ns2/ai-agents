@@ -1,0 +1,35 @@
+Dec 15 06:00:06 web01 sshd[2105]: Accepted publickey for deploy from 192.0.2.8 port 41459 ssh2
+Dec 15 06:03:48 web01 CRON[2106]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 06:03:54 web01 sshd[2108]: Accepted publickey for karim from 192.0.2.31 port 41981 ssh2
+Dec 15 06:04:00 web01 sshd[2111]: Accepted publickey for deploy from 192.0.2.8 port 58651 ssh2
+Dec 15 06:04:06 web01 sshd[2119]: Accepted publickey for deploy from 192.0.2.8 port 52794 ssh2
+Dec 15 06:06:17 web01 CRON[2120]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 06:06:23 web01 sshd[2120]: Accepted publickey for anna from 192.0.2.14 port 40429 ssh2
+Dec 15 06:06:29 web01 sshd[2125]: Accepted publickey for anna from 192.0.2.14 port 52487 ssh2
+Dec 15 06:08:11 web01 sshd[2129]: Failed password for deploy from 192.0.2.8 port 46608 ssh2
+Dec 15 06:08:17 web01 sshd[2129]: Accepted publickey for deploy from 192.0.2.8 port 59932 ssh2
+Dec 15 06:11:26 web01 CRON[2130]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 06:11:32 web01 sshd[2138]: Accepted publickey for karim from 192.0.2.31 port 54406 ssh2
+Dec 15 06:12:49 web01 sshd[2139]: Failed password for anna from 192.0.2.14 port 59480 ssh2
+Dec 15 06:12:55 web01 sshd[2139]: Accepted publickey for anna from 192.0.2.14 port 56018 ssh2
+Dec 15 06:13:01 web01 sshd[2148]: Accepted publickey for karim from 192.0.2.31 port 44546 ssh2
+Dec 15 06:13:42 web01 CRON[2149]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 06:13:48 web01 sshd[2154]: Accepted publickey for anna from 192.0.2.14 port 57137 ssh2
+Dec 15 06:13:54 web01 sshd[2155]: Accepted publickey for karim from 192.0.2.31 port 42448 ssh2
+Dec 15 06:14:00 web01 sshd[2157]: Accepted publickey for deploy from 192.0.2.8 port 46728 ssh2
+Dec 15 06:16:59 web01 CRON[2158]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 06:17:05 web01 sshd[2164]: Accepted publickey for anna from 192.0.2.14 port 53109 ssh2
+Dec 15 06:21:47 web01 sshd[2166]: Failed password for anna from 192.0.2.14 port 51989 ssh2
+Dec 15 06:21:53 web01 sshd[2166]: Accepted publickey for anna from 192.0.2.14 port 54219 ssh2
+Dec 15 06:21:59 web01 sshd[2173]: Accepted publickey for deploy from 192.0.2.8 port 42192 ssh2
+Dec 15 06:27:40 web01 CRON[2174]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 06:27:46 web01 sshd[2177]: Accepted publickey for deploy from 192.0.2.8 port 55685 ssh2
+Dec 15 06:27:52 web01 sshd[2184]: Accepted publickey for anna from 192.0.2.14 port 45484 ssh2
+Dec 15 06:27:58 web01 sshd[2190]: Accepted publickey for anna from 192.0.2.14 port 44892 ssh2
+Dec 15 06:31:05 web01 CRON[2191]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 06:31:11 web01 sshd[2198]: Accepted publickey for karim from 192.0.2.31 port 40159 ssh2
+Dec 15 06:31:17 web01 sshd[2201]: Accepted publickey for anna from 192.0.2.14 port 43963 ssh2
+Dec 15 06:31:23 web01 sshd[2210]: Accepted publickey for anna from 192.0.2.14 port 59693 ssh2
+Dec 15 06:35:50 web01 CRON[2211]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 06:35:56 web01 sshd[2219]: Accepted publickey for anna from 192.0.2.14 port 53473 ssh2
+Dec 15 06:36:02 web01 sshd[2224]: Accepted publickey for karim from 192.0.2.31 port 45911 ssh2
