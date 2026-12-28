@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}{{ agent.name }}{% endblock %}
+{% block content %}
+<h1>{{ agent.name }}</h1>
+<p class="intro">{{ run.question or agent.task }}</p>
+{% if run.files %}<p class="note">{{ run.files|join(", ") }}</p>{% endif %}
+<div id="run" data-run="{{ run.id }}" data-word="{{ agent.result_word }}" data-quiz="{{ 'yes' if agent.slug == 'study' }}">
+<p id="status" role="status">Starting the agent</p>
+<section id="result" hidden></section>
+<details id="work" open><summary>What the agent did</summary><ol id="steps"></ol></details>
+</div>
+<p><a href="/agent/{{ agent.slug }}">Use this agent again</a></p>
+<noscript><p class="error">This page needs JavaScript to show the steps.</p></noscript>
+{% endblock %}
+{% block script %}<script src="/static/run.js"></script>{% endblock %}

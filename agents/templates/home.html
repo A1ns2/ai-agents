@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Agents that <mark>show their proof</mark></h1>
+<p class="intro">Each agent has one job. It works on this computer, with a free AI model, and marks the exact line behind every finding.</p>
+<ul class="agents">
+{% for agent in agents %}
+<li><a href="/agent/{{ agent.slug }}"><strong>{{ agent.name }}</strong><span>{{ agent.job }}</span></a></li>
+{% endfor %}
+</ul>
+<p class="note">Your files stay on this computer and are forgotten when the app stops. Only the research agent uses the internet: it sends its search words to Wikipedia.</p>
+{% endblock %}
